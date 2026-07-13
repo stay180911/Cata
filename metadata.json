@@ -1,0 +1,8 @@
+{
+  "name": "Cata",
+  "description": "Una aplicación escolar didáctica e interactiva para aprender sobre la conservación y combatir la deforestación de los ecosistemas del Perú junto a Cata, tu espíritu guía.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

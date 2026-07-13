@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Quicksand:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-body: "Quicksand", sans-serif;
+  
+  --color-primary: #0f5238;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #2d6a4f;
+  --color-on-primary-container: #a8e7c5;
+  --color-secondary: #006399;
+  --color-secondary-container: #67bafd;
+  --color-on-secondary-container: #004972;
+  --color-tertiary: #773400;
+  --color-tertiary-container: #9c4600;
+  --color-on-tertiary-container: #ffd0b7;
+  --color-background: #fdfae7;
+  --color-on-background: #1c1c11;
+  --color-surface: #fdfae7;
+  --color-surface-variant: #e6e3d0;
+  --color-on-surface: #1c1c11;
+  --color-on-surface-variant: #404943;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-outline: #707973;
+  --color-outline-variant: #bfc9c1;
+}
+
+/* Extra utility classes for handmade look & feel */
+.handmade-card {
+  border: 2px solid var(--color-outline-variant);
+  border-radius: 24px 12px 28px 16px / 16px 28px 12px 24px;
+}
+
+.handmade-card-dark {
+  border: 2px solid rgba(138, 147, 140, 0.3);
+  border-radius: 24px 12px 28px 16px / 16px 28px 12px 24px;
+}
+
+.pressable-btn {
+  box-shadow: 0 4px 0 0 rgba(0, 0, 0, 0.2);
+  transition: all 0.1s ease;
+}
+
+.pressable-btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.2);
+}
+
+.pressable-btn-dark {
+  box-shadow: 0 4px 0 0 rgba(0, 0, 0, 0.5);
+  transition: all 0.1s ease;
+}
+
+.pressable-btn-dark:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 0 rgba(0, 0, 0, 0.5);
+}
+
+.wobbly-card {
+  border-radius: 12% 8% 10% 9% / 10% 12% 9% 11%;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #bfc9c1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #707973;
+}
